@@ -19,17 +19,17 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./marca/favicon.svg" type="image/svg+xml">
 <script>
-(function(){var d=document.documentElement,q=location.search,g=false;try{g=!!document.createElement('canvas').getContext('webgl2')}catch(e){}
+(function(){var d=document.documentElement,q=location.search;
 var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var tumbado=innerHeight<480&&innerWidth>innerHeight;
-if(g&&!quieto&&!tumbado&&q.indexOf('fijo')<0){d.className='con-3d'+(location.hash||q.indexOf('directo')>=0?'':' entrando');
+if(window.WebGL2RenderingContext&&!quieto&&!tumbado&&q.indexOf('fijo')<0){d.className='con-3d'+(location.hash||q.indexOf('directo')>=0?'':' entrando');
 // todo lo que hace falta para la portada empieza a bajar ya, sin esperar turno
-[['modulepreload','./assets/mundo-BrZ524PL.js'],['modulepreload','./assets/entrada-C5KNn7IJ.js'],['fetch','formas.json'],['fetch','modelos/deposito.glb'],['fetch','estudio/paneles.json'],['image','estudio/camisa_normal.png'],['image','estudio/camisa_punto.png'],['image','estudio/pared.webp'],['image','estudio/suelos.webp']].forEach(function(x){
+[['modulepreload','./assets/mundo-WZTkQ8vq.js'],['modulepreload','./assets/entrada-4JpV7RXF.js'],['fetch','formas.json'],['fetch','modelos/deposito.glb'],['fetch','estudio/paneles.json'],['image','estudio/camisa_normal.png'],['image','estudio/camisa_punto.png'],['image','estudio/pared.webp'],['image','estudio/suelos.webp']].forEach(function(x){
 if(x[1][0]=='%')return;var l=document.createElement('link');l.crossOrigin='anonymous';if(x[0]=='modulepreload')l.rel=x[0];else{if(x[1]=='formas.json'&&d.className.indexOf('entrando')<0)return;l.rel='preload';l.as=x[0]}l.href=x[1];document.head.appendChild(l)})
 }else d.className='sin-3d'})()
 </script>
-  <script type="module" crossorigin src="./assets/index-8-QwpTvb.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CIEDzS-_.css">
+  <script type="module" crossorigin src="./assets/index-CFpEuX0I.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BtGB-8t-.css">
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -158,7 +158,7 @@ if(x[1][0]=='%')return;var l=document.createElement('link');l.crossOrigin='anony
   </section>
 </main>
 
-<div id="entrada"><canvas></canvas><button type="button">Saltar</button></div>
+<div id="entrada"><i class="traza"></i><canvas></canvas><button type="button">Saltar</button></div>
 <div id="corte" aria-hidden="true"></div>
 </body>
 </html>
