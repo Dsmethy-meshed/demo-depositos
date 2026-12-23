@@ -24,11 +24,11 @@ var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var tumbado=innerHeight<480&&innerWidth>innerHeight;
 if(g&&!quieto&&!tumbado&&q.indexOf('fijo')<0){d.className='con-3d'+(location.hash||q.indexOf('directo')>=0?'':' entrando');
 // todo lo que hace falta para la portada empieza a bajar ya, sin esperar turno
-[['modulepreload','./assets/mundo-CY1oOo0P.js'],['modulepreload','./assets/entrada-C5KNn7IJ.js'],['fetch','formas.json'],['fetch','modelos/deposito.glb'],['fetch','estudio/paneles.json'],['image','estudio/camisa_normal.png'],['image','estudio/camisa_punto.png'],['image','estudio/pared.webp'],['image','estudio/suelos.webp']].forEach(function(x){
+[['modulepreload','./assets/mundo-BrZ524PL.js'],['modulepreload','./assets/entrada-C5KNn7IJ.js'],['fetch','formas.json'],['fetch','modelos/deposito.glb'],['fetch','estudio/paneles.json'],['image','estudio/camisa_normal.png'],['image','estudio/camisa_punto.png'],['image','estudio/pared.webp'],['image','estudio/suelos.webp']].forEach(function(x){
 if(x[1][0]=='%')return;var l=document.createElement('link');l.crossOrigin='anonymous';if(x[0]=='modulepreload')l.rel=x[0];else{if(x[1]=='formas.json'&&d.className.indexOf('entrando')<0)return;l.rel='preload';l.as=x[0]}l.href=x[1];document.head.appendChild(l)})
 }else d.className='sin-3d'})()
 </script>
-  <script type="module" crossorigin src="./assets/index-BKx08dqC.js"></script>
+  <script type="module" crossorigin src="./assets/index-8-QwpTvb.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-CIEDzS-_.css">
 </head>
 <body>
