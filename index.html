@@ -22,10 +22,14 @@
 (function(){var d=document.documentElement,q=location.search,g=false;try{g=!!document.createElement('canvas').getContext('webgl2')}catch(e){}
 var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var tumbado=innerHeight<480&&innerWidth>innerHeight;
-if(g&&!quieto&&!tumbado&&q.indexOf('fijo')<0){d.className='con-3d'+(location.hash||q.indexOf('directo')>=0?'':' entrando')}else d.className='sin-3d'})()
-</script>
-  <script type="module" crossorigin src="./assets/index-CQWRBoEl.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DXI1yeGS.css">
+if(g&&!quieto&&!tumbado&&q.indexOf('fijo')<0){d.className='con-3d'+(location.hash||q.indexOf('directo')>=0?'':' entrando');
+// todo lo que hace falta para la portada empieza a bajar ya, sin esperar turno
+[['modulepreload','./assets/mundo-CY1oOo0P.js'],['modulepreload','./assets/entrada-C5KNn7IJ.js'],['fetch','formas.json'],['fetch','modelos/deposito.glb'],['fetch','estudio/paneles.json'],['image','estudio/camisa_normal.png'],['image','estudio/camisa_punto.png'],['image','estudio/pared.webp'],['image','estudio/suelos.webp']].forEach(function(x){
+if(x[1][0]=='%')return;var l=document.createElement('link');l.crossOrigin='anonymous';if(x[0]=='modulepreload')l.rel=x[0];else{if(x[1]=='formas.json'&&d.className.indexOf('entrando')<0)return;l.rel='preload';l.as=x[0]}l.href=x[1];document.head.appendChild(l)})
+}else d.className='sin-3d'})()
+</script>
+  <script type="module" crossorigin src="./assets/index-BKx08dqC.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CIEDzS-_.css">
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -87,8 +91,8 @@ if(g&&!quieto&&!tumbado&&q.indexOf('fijo')<0){d.className='con-3d'+(location.has
       <div class="trabajos-texto">
         <h2 id="t-trabajos">Lo que sale del taller</h2>
         <ol class="obras">
-          <li class="obra" data-ir="1.05"><button type="button">Depósitos</button><div class="obra-texto"><p>Para vino, con una o varias camisas de refrigeración y la boca que mejor te venga: ovalada o rectangular.</p></div><img class="fija" loading="lazy" src="./fijas/obra-deposito.webp" alt="Depósito con dos camisas de refrigeración y boca rectangular" width="1600" height="1000"></li>
-          <li class="obra" data-ir="2.5"><button type="button">Tuberías</button><div class="obra-texto"><p>Líneas de gran diámetro con codos por gajos: tramos de tubo cortados en ángulo y soldados hasta completar la curva.</p></div><img class="fija" loading="lazy" src="./fijas/obra-tuberia.webp" alt="Codo de tubería de gran diámetro hecho por gajos" width="1600" height="1000"></li>
+          <li class="obra" data-ir="1.1"><button type="button">Depósitos</button><div class="obra-texto"><p>Para vino, con una o varias camisas de refrigeración y la boca que mejor te venga: ovalada o rectangular.</p></div><img class="fija" loading="lazy" src="./fijas/obra-deposito.webp" alt="Depósito con dos camisas de refrigeración y boca rectangular" width="1600" height="1000"></li>
+          <li class="obra" data-ir="2.7"><button type="button">Tuberías</button><div class="obra-texto"><p>Líneas de gran diámetro con codos por gajos: tramos de tubo cortados en ángulo y soldados hasta completar la curva.</p></div><img class="fija" loading="lazy" src="./fijas/obra-tuberia.webp" alt="Codo de tubería de gran diámetro hecho por gajos" width="1600" height="1000"></li>
           <li class="obra" data-ir="3.8"><button type="button">Estructuras</button><div class="obra-texto"><p>Bancadas, soportes y equipos completos, como este recipiente horizontal montado con su bomba sobre la misma estructura.</p></div><img class="fija" loading="lazy" src="./fijas/obra-estructura.webp" alt="Recipiente horizontal con bomba sobre una bancada de acero" width="1600" height="1000"></li>
           <li class="obra" data-ir="5"><button type="button">Montaje y mantenimiento</button><div class="obra-texto"><p>Llevamos el equipo, lo colocamos en su sitio y nos ocupamos del mantenimiento de maquinaria agrícola e industrial.</p></div><img class="fija" loading="lazy" src="./fijas/obra-montaje.webp" alt="Un gancho de grúa amarillo deja un depósito en su sitio" width="1600" height="1000"></li>
         </ol>
@@ -155,6 +159,6 @@ if(g&&!quieto&&!tumbado&&q.indexOf('fijo')<0){d.className='con-3d'+(location.has
 </main>
 
 <div id="entrada"><canvas></canvas><button type="button">Saltar</button></div>
-<div id="corte" aria-hidden="true"></div>
+<div id="corte" aria-hidden="true"></div>
 </body>
 </html>
